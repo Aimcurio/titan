@@ -40,3 +40,7 @@ This documentation commit updates the main-page navigation, current status, time
 ## Adding the next event
 
 Add a dated entry describing the work, its exact commit or source identities, verification actually performed, results including failures, and remaining blockers. Link raw evidence when available. Correct an earlier conclusion with a new entry and commit so both the old conclusion and correction remain inspectable. See [the workflow](docs/HISTORY_WORKFLOW.md).
+
+## November 30, 2026 — Retention reconciliation
+
+Rechecked the October 20 archive against the published Git objects and bound the evidence to the separately published completion commit and tree. The [reconciliation record](docs/history/2026-11-30-retention-reconciliation.md) preserves the exact revisions, check results and unresolved companion inputs.
